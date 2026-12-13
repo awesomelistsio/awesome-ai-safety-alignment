@@ -33,6 +33,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [DeepMind Safety Research](https://deepmind.google/discover/blog) – Research into scalable oversight, alignment, robustness.
 - [Center for AI Safety (CAIS)](https://www.safe.ai/) – Public safety education, benchmarks, and policy guidance.
 - [ELEUTHERAI](https://www.eleuther.ai/) – Open-source AI research with safety-driven initiatives.
+- [Hermes Labs](https://hermes-labs.ai/research) — Studies how missing observations affect AI agent evaluations and how to tell whether a prompt injection check ran.
   
 ## Safety Frameworks
 
