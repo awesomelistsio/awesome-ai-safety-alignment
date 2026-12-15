@@ -74,6 +74,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) – Multi-domain dataset for AI harm classification and safety testing.
 - [RealToxicityPrompts](https://allenai.org/data/real-toxicity-prompts) – Adversarial or harmful prompts used in robustness evaluation.
 - [AdvBench](https://github.com/safety-ai/AdvBench) – Dataset for adversarial attacks and safety testing.
+- [ReSA Dataset](https://huggingface.co/datasets/ByteDance-Seed/ReSA) – 80K synthetic safety alignment dataset implementing "Answer-Then-Check" reasoning for jailbreak defense and over-refusal mitigation (ICLR 2026).
 
 ## Learning Resources
 
